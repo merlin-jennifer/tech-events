@@ -1,15 +1,41 @@
 [
   {
     "source": "Meetup",
-    "title": "Claude Cowork: What AI Agent Skills Are + How to Customize Them",
-    "url": "https://www.meetup.com/above-the-model/events/316684583/",
+    "title": "TechConnect: Global Virtual Job & Networking Event for Data, AI, and Tech Pros",
+    "url": "https://www.meetup.com/ac-yyz/events/317272590/",
     "location": "Online",
-    "dates": "Dec 01, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-01 19:00:00",
+    "dates": "Dec 02, 2026 \u00b7 4:00 PM",
+    "sort_date": "2026-12-02 16:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Above the Model",
+    "organization": "Toronto Analytics.Club: Data & AI Community, Connect. Grow.",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Building AI Skills with Kobo",
+    "url": "https://www.meetup.com/technology-ai/events/317534430/",
+    "location": "Online",
+    "dates": "Dec 03, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-03 19:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "technology.ai",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "FREE REMOTE | AI GROWTH CIRCLE (AN OPEN AI FORUM FOR ALL)",
+    "url": "https://www.meetup.com/ai-growth-circle/events/315939841/",
+    "location": "Online",
+    "dates": "Dec 03, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-03 19:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "AI Growth Circle",
     "curated": false
   },
   {
