@@ -1,15 +1,41 @@
 [
   {
     "source": "Meetup",
-    "title": "TechConnect: Global Virtual Job & Networking Event for Data, AI, and Tech Pros",
-    "url": "https://www.meetup.com/ac-yyz/events/317272590/",
+    "title": "Microsoft Copilot for Small Business: Real Automation Wins | Free NYC Class",
+    "url": "https://www.meetup.com/ai-security-automationmasterclasses/events/317251475/",
     "location": "Online",
-    "dates": "Dec 02, 2026 \u00b7 4:00 PM",
-    "sort_date": "2026-12-02 16:00:00",
+    "dates": "Dec 03, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-03 12:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Toronto Analytics.Club: Data & AI Community, Connect. Grow.",
+    "organization": "New York AI, Security & Automation Master Classes",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Precision Pitch Practice (RECURRING)",
+    "url": "https://www.meetup.com/boston_new_technology/events/317413162/",
+    "location": "Online",
+    "dates": "Dec 03, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-03 12:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Boston New Technology (BNT)",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "SQL Community Engineering Call",
+    "url": "https://www.meetup.com/triad-microsoft-data-platform-user-group/events/317582058/",
+    "location": "Online",
+    "dates": "Dec 03, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-03 12:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Triad Microsoft Data Platform User Group",
     "curated": false
   },
   {
@@ -23,19 +49,6 @@
     "themes": [],
     "prize": "",
     "organization": "technology.ai",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "FREE REMOTE | AI GROWTH CIRCLE (AN OPEN AI FORUM FOR ALL)",
-    "url": "https://www.meetup.com/ai-growth-circle/events/315939841/",
-    "location": "Online",
-    "dates": "Dec 03, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-03 19:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI Growth Circle",
     "curated": false
   },
   {
