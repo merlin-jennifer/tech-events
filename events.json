@@ -1,67 +1,15 @@
 [
   {
     "source": "Meetup",
-    "title": "Will AI take your job? A open place to start, share, and LEARN AI",
-    "url": "https://www.meetup.com/it-pro-ai-hump/events/317441443/",
+    "title": "FinTech AI Tuesday with Krishna Yarlagadda: Procurement-Ready AI",
+    "url": "https://www.meetup.com/ai-2030-responsible-artificial-intelligence/events/317639182/",
     "location": "Online",
-    "dates": "Dec 05, 2026 \u00b7 11:00 AM",
-    "sort_date": "2026-12-05 11:00:00",
+    "dates": "Dec 08, 2026 \u00b7 10:30 AM",
+    "sort_date": "2026-12-08 10:30:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "Getting over the AI Hump",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "How to get your Agentic AI on!",
-    "url": "https://www.meetup.com/it-pro-ai-hump/events/316871276/",
-    "location": "Online",
-    "dates": "Dec 09, 2026 \u00b7 7:00 PM",
-    "sort_date": "2026-12-09 19:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "Getting over the AI Hump",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "AI for Developers: Productivity, Building, and Dev Setup",
-    "url": "https://www.meetup.com/the-ubuntu-techhive-north-america/events/317693570/",
-    "location": "Online",
-    "dates": "Dec 12, 2026 \u00b7 10:30 AM",
-    "sort_date": "2026-12-12 10:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "The Ubuntu TechHive North America",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Developer Discussion Night (AI, Tools, Trends & More)",
-    "url": "https://www.meetup.com/codentalk/events/316493344/",
-    "location": "Online",
-    "dates": "Dec 15, 2026 \u00b7 6:30 PM",
-    "sort_date": "2026-12-15 18:30:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "TalknCode",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
-    "title": "Let's talk AI",
-    "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
-    "location": "Online",
-    "dates": "Dec 19, 2026 \u00b7 2:00 PM",
-    "sort_date": "2026-12-19 14:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "AI Office Hours",
+    "organization": "AI 2030: Responsible Artificial Intelligence for All",
     "curated": false
   }
 ]
