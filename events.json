@@ -11,5 +11,18 @@
     "prize": "",
     "organization": "AI 2030: Responsible Artificial Intelligence for All",
     "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "AI Safety Monday: From Demo to Deployment \u2014 Passing the AI Risk Review",
+    "url": "https://www.meetup.com/ai-2030-responsible-artificial-intelligence/events/317639186/",
+    "location": "Online",
+    "dates": "Dec 14, 2026 \u00b7 10:30 AM",
+    "sort_date": "2026-12-14 10:30:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "AI 2030: Responsible Artificial Intelligence for All",
+    "curated": false
   }
 ]
