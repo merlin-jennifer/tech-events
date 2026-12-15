@@ -1,15 +1,41 @@
 [
   {
     "source": "Meetup",
-    "title": "Let's talk AI",
-    "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
+    "title": "Copilot, Microsoft 365 & Power Platform product updates call",
+    "url": "https://www.meetup.com/global-microsoft-365-dev-meetup/events/317790308/",
     "location": "Online",
-    "dates": "Dec 19, 2026 \u00b7 2:00 PM",
-    "sort_date": "2026-12-19 14:00:00",
+    "dates": "Dec 15, 2026 \u00b7 8:00 AM",
+    "sort_date": "2026-12-15 08:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "AI Office Hours",
+    "organization": "Global Copilot, Microsoft 365 & Power Platform Meetup",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "AI Wrote it.  Who tested it?",
+    "url": "https://www.meetup.com/software-quality-assurance/events/317471057/",
+    "location": "Online",
+    "dates": "Dec 15, 2026 \u00b7 10:00 AM",
+    "sort_date": "2026-12-15 10:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Software Testing",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Coding Club",
+    "url": "https://www.meetup.com/westside-coding-club/events/317588343/",
+    "location": "Online",
+    "dates": "Dec 15, 2026 \u00b7 6:00 PM",
+    "sort_date": "2026-12-15 18:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "Westside Coding Club",
     "curated": false
   }
 ]
