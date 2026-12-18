@@ -1,28 +1,41 @@
 [
   {
     "source": "Meetup",
-    "title": "Let's talk AI",
-    "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
+    "title": "Women in AI+security+data governance and engineering - Friday Monthly Meeting",
+    "url": "https://www.meetup.com/women-in-green-clean-ai-meetup-group/events/317521252/",
     "location": "Online",
-    "dates": "Dec 19, 2026 \u00b7 2:00 PM",
-    "sort_date": "2026-12-19 14:00:00",
+    "dates": "Dec 18, 2026 \u00b7 4:00 PM",
+    "sort_date": "2026-12-18 16:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "AI Office Hours",
+    "organization": "Women in AI+security+energy+data governance Meetup Group",
     "curated": false
   },
   {
     "source": "Meetup",
-    "title": "Introducing Kobo: A Modern, AI-Conscious Programming Language",
-    "url": "https://www.meetup.com/technology-ai/events/317770475/",
+    "title": "Copilot, Microsoft 365 & Power Platform product updates call",
+    "url": "https://www.meetup.com/global-microsoft-365-dev-meetup/events/317858772/",
     "location": "Online",
-    "dates": "Dec 28, 2026 \u00b7 3:00 PM",
-    "sort_date": "2026-12-28 15:00:00",
+    "dates": "Dec 22, 2026 \u00b7 8:00 AM",
+    "sort_date": "2026-12-22 08:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "technology.ai",
+    "organization": "Global Copilot, Microsoft 365 & Power Platform Meetup",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "San Diego Tech Coffee Online",
+    "url": "https://www.meetup.com/sandiego-tech-coffee/events/317674522/",
+    "location": "Online",
+    "dates": "Dec 22, 2026 \u00b7 9:00 AM",
+    "sort_date": "2026-12-22 09:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "San Diego Tech Coffee",
     "curated": false
   }
 ]
