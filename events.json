@@ -1,15 +1,41 @@
 [
   {
     "source": "Meetup",
-    "title": "Let's talk AI",
-    "url": "https://www.meetup.com/machine-learning-workshop/events/316287417/",
+    "title": "Lead Like You Have a Chief of Staff: The AI Workshop for CEOs [ONLINE]",
+    "url": "https://www.meetup.com/the-ai-briefing-room/events/317707368/",
     "location": "Online",
-    "dates": "Dec 19, 2026 \u00b7 2:00 PM",
-    "sort_date": "2026-12-19 14:00:00",
+    "dates": "Dec 21, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-21 12:00:00",
     "state": "upcoming",
     "themes": [],
     "prize": "",
-    "organization": "AI Office Hours",
+    "organization": "The AI Briefing Room",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Reels for Your Business Without Learning Editing Software [ONLINE]",
+    "url": "https://www.meetup.com/the-ai-briefing-room/events/317849681/",
+    "location": "Online",
+    "dates": "Dec 23, 2026 \u00b7 3:00 PM",
+    "sort_date": "2026-12-23 15:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "The AI Briefing Room",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Take Fridays Back: A Time-Saving AI Session for Owners [ONLINE]",
+    "url": "https://www.meetup.com/the-ai-briefing-room/events/317707400/",
+    "location": "Online",
+    "dates": "Dec 28, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-28 12:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "The AI Briefing Room",
     "curated": false
   },
   {
@@ -23,6 +49,19 @@
     "themes": [],
     "prize": "",
     "organization": "technology.ai",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "AI COMMUNITY NIGHT - Tuesdays @7pm (FREE|Remote) - a group-led event",
+    "url": "https://www.meetup.com/ai-growth-circle/events/317016394/",
+    "location": "Online",
+    "dates": "Dec 29, 2026 \u00b7 7:00 PM",
+    "sort_date": "2026-12-29 19:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "AI Growth Circle",
     "curated": false
   }
 ]
