@@ -1,19 +1,6 @@
 [
   {
     "source": "Meetup",
-    "title": "Lead Like You Have a Chief of Staff: The AI Workshop for CEOs [ONLINE]",
-    "url": "https://www.meetup.com/the-ai-briefing-room/events/317707368/",
-    "location": "Online",
-    "dates": "Dec 21, 2026 \u00b7 12:00 PM",
-    "sort_date": "2026-12-21 12:00:00",
-    "state": "upcoming",
-    "themes": [],
-    "prize": "",
-    "organization": "The AI Briefing Room",
-    "curated": false
-  },
-  {
-    "source": "Meetup",
     "title": "Reels for Your Business Without Learning Editing Software [ONLINE]",
     "url": "https://www.meetup.com/the-ai-briefing-room/events/317849681/",
     "location": "Online",
@@ -23,6 +10,19 @@
     "themes": [],
     "prize": "",
     "organization": "The AI Briefing Room",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Small Tasks, Big Savings: Everyday AI for Business Owners [ONLINE]",
+    "url": "https://www.meetup.com/the-ai-founders-workshop/events/317707398/",
+    "location": "Online",
+    "dates": "Dec 28, 2026 \u00b7 12:00 PM",
+    "sort_date": "2026-12-28 12:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "The AI Founders Workshop",
     "curated": false
   },
   {
@@ -62,6 +62,19 @@
     "themes": [],
     "prize": "",
     "organization": "AI Growth Circle",
+    "curated": false
+  },
+  {
+    "source": "Meetup",
+    "title": "Start 2027 Posting Video Every Week, Edited with AI [ONLINE]",
+    "url": "https://www.meetup.com/the-ai-briefing-room/events/317849762/",
+    "location": "Online",
+    "dates": "Dec 30, 2026 \u00b7 3:00 PM",
+    "sort_date": "2026-12-30 15:00:00",
+    "state": "upcoming",
+    "themes": [],
+    "prize": "",
+    "organization": "The AI Briefing Room",
     "curated": false
   }
 ]
